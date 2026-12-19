@@ -2,11 +2,11 @@
 
 Ce dépôt publie <https://institut-du-numerique-responsable.github.io/>, la page de présentation des projets open source de l'INR en six langues : français, anglais, allemand, néerlandais, espagnol et italien.
 
-## D'où vient le contenu
+## Source du contenu
 
 Le contenu vient du profil GitHub de l'organisation : les fichiers `profile/README*.md` du dépôt [`.github`](https://github.com/Institut-du-Numerique-Responsable/.github). Modifiez ces fichiers, pas les pages HTML de ce dépôt. Le script `outils/build.py` les lit et reconstruit le site.
 
-## Pourquoi ce site
+## Ce que ce site apporte
 
 La page de profil vit sur `github.com`, un domaine que l'INR ne contrôle pas. Ce site reprend le même contenu sur un domaine où l'INR peut déclarer :
 
