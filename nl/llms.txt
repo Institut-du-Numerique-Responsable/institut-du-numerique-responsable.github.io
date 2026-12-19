@@ -1,4 +1,4 @@
-# Vrije tools voor zuinige, toegankelijke en nuttige IT
+# Vrije tools voor zuinige, toegankelijke en ethische IT
 
 > Het Institut du Numérique Responsable (INR, Instituut voor Duurzame IT) is een Franse vereniging zonder winstoogmerk (loi 1901), opgericht in 2018. Wij publiceren hier 25 open source-repository's.
 

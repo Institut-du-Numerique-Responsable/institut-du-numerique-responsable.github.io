@@ -1,4 +1,4 @@
-# Open source tools for frugal, accessible and useful IT
+# Open source tools for frugal, accessible and ethical IT
 
 > The Institut du Numérique Responsable (INR, Institute for Sustainable IT) is a French non-profit association (loi 1901) founded in 2018. We publish 25 open source repositories here.
 

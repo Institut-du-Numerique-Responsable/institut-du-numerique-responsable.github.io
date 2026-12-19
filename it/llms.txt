@@ -1,4 +1,4 @@
-# Strumenti liberi per un digitale sobrio, accessibile e utile
+# Strumenti liberi per un digitale sobrio, accessibile ed etico
 
 > L'Institut du Numérique Responsable (INR, Istituto per il digitale responsabile) è un'associazione francese senza scopo di lucro (loi 1901) fondata nel 2018. Qui pubblichiamo 25 repository open source.
 

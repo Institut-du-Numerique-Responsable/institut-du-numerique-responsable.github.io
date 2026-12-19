@@ -4,12 +4,12 @@
 
 ## Cette page par langue
 
-- [Français](https://institut-du-numerique-responsable.github.io/llms-full.txt): Des outils libres pour un numérique sobre, accessible et utile
-- [English](https://institut-du-numerique-responsable.github.io/en/llms.txt): Open source tools for frugal, accessible and useful IT
-- [Deutsch](https://institut-du-numerique-responsable.github.io/de/llms.txt): Freie Werkzeuge für eine sparsame, barrierefreie und nützliche Digitalisierung
-- [Nederlands](https://institut-du-numerique-responsable.github.io/nl/llms.txt): Vrije tools voor zuinige, toegankelijke en nuttige IT
-- [Español](https://institut-du-numerique-responsable.github.io/es/llms.txt): Herramientas libres para una TI sobria, accesible y útil
-- [Italiano](https://institut-du-numerique-responsable.github.io/it/llms.txt): Strumenti liberi per un digitale sobrio, accessibile e utile
+- [Français](https://institut-du-numerique-responsable.github.io/llms-full.txt): Des outils libres pour un numérique sobre, accessible et éthique
+- [English](https://institut-du-numerique-responsable.github.io/en/llms.txt): Open source tools for frugal, accessible and ethical IT
+- [Deutsch](https://institut-du-numerique-responsable.github.io/de/llms.txt): Freie Werkzeuge für eine sparsame, barrierefreie und ethische Digitalisierung
+- [Nederlands](https://institut-du-numerique-responsable.github.io/nl/llms.txt): Vrije tools voor zuinige, toegankelijke en ethische IT
+- [Español](https://institut-du-numerique-responsable.github.io/es/llms.txt): Herramientas libres para una TI sobria, accesible y ética
+- [Italiano](https://institut-du-numerique-responsable.github.io/it/llms.txt): Strumenti liberi per un digitale sobrio, accessibile ed etico
 
 ## Sites de projet
 

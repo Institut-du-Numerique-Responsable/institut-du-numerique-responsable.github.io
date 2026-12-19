@@ -1,4 +1,4 @@
-# Herramientas libres para una TI sobria, accesible y útil
+# Herramientas libres para una TI sobria, accesible y ética
 
 > El Institut du Numérique Responsable (INR, Instituto de TI Responsable) es una asociación francesa sin ánimo de lucro (loi 1901) creada en 2018. Publicamos aquí 25 repositorios de código abierto.
 

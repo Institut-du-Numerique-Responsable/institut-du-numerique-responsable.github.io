@@ -1,4 +1,4 @@
-# Des outils libres pour un numérique sobre, accessible et utile
+# Des outils libres pour un numérique sobre, accessible et éthique
 
 > L'Institut du Numérique Responsable (INR) est une association française loi 1901 créée en 2018. Nous publions ici 25 dépôts open source.
 

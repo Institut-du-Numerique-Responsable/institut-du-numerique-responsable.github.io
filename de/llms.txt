@@ -1,4 +1,4 @@
-# Freie Werkzeuge für eine sparsame, barrierefreie und nützliche Digitalisierung
+# Freie Werkzeuge für eine sparsame, barrierefreie und ethische Digitalisierung
 
 > Das Institut du Numérique Responsable (INR, Institut für nachhaltige IT) ist ein gemeinnütziger Verein nach französischem Recht (loi 1901), gegründet 2018. Wir veröffentlichen hier 25 Open-Source-Repositories.
 
