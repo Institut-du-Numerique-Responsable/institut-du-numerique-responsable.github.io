@@ -1,0 +1,25 @@
+# Institut du Numérique Responsable
+
+> Outils open source de l'Institut du Numérique Responsable (INR), membre du réseau européen ISIT : écoconception, sobriété numérique, accessibilité et IA responsable.
+
+## Cette page par langue
+
+- [Français](https://institut-du-numerique-responsable.github.io/llms-full.txt): Des outils libres pour un numérique sobre, accessible et utile
+- [English](https://institut-du-numerique-responsable.github.io/en/llms.txt): Open source tools for frugal, accessible and useful IT
+- [Deutsch](https://institut-du-numerique-responsable.github.io/de/llms.txt): Freie Werkzeuge für eine sparsame, barrierefreie und nützliche Digitalisierung
+- [Nederlands](https://institut-du-numerique-responsable.github.io/nl/llms.txt): Vrije tools voor zuinige, toegankelijke en nuttige IT
+- [Español](https://institut-du-numerique-responsable.github.io/es/llms.txt): Herramientas libres para una TI sobria, accesible y útil
+- [Italiano](https://institut-du-numerique-responsable.github.io/it/llms.txt): Strumenti liberi per un digitale sobrio, accessibile e utile
+
+## Sites de projet
+
+- [architecture-informatique-responsable](https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/llms.txt)
+- [green-claude](https://institut-du-numerique-responsable.github.io/green-claude/llms.txt)
+- [green-codex](https://institut-du-numerique-responsable.github.io/green-codex/llms.txt)
+- [green-skill](https://institut-du-numerique-responsable.github.io/green-skill/llms.txt)
+- [nr-analysis-cli](https://institut-du-numerique-responsable.github.io/nr-analysis-cli/llms.txt)
+- [GPC-ONR](https://institut-du-numerique-responsable.github.io/GPC-ONR/llms.txt)
+- [claude_skill_accessibilite](https://institut-du-numerique-responsable.github.io/claude_skill_accessibilite/llms.txt)
+- [guide-maturite-parties-prenantes](https://institut-du-numerique-responsable.github.io/guide-maturite-parties-prenantes/llms.txt)
+- [bw_camera](https://institut-du-numerique-responsable.github.io/bw_camera/llms.txt)
+- [charte_benr](https://institut-du-numerique-responsable.github.io/charte_benr/llms.txt)

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page introuvable | Institut du Numérique Responsable</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  <script>
+    // Le dépôt BP-AIR s'appelle désormais architecture-informatique-responsable.
+    var ancien = "/BP-AIR/";
+    if (location.pathname.indexOf(ancien) === 0) {
+      location.replace("/architecture-informatique-responsable/" + location.pathname.slice(ancien.length) + location.hash);
+    }
+  </script>
+</head>
+<body>
+  <main id="contenu">
+    <h1>Page introuvable</h1>
+    <p>Cette adresse n'existe pas ou a changé. <span lang="en">This address does not exist or has moved.</span></p>
+    <p><a href="/">Accueil</a> · <a href="/en/" lang="en">Home</a> · <a href="https://github.com/Institut-du-Numerique-Responsable">GitHub</a></p>
+  </main>
+</body>
+</html>
