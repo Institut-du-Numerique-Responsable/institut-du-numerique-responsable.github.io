@@ -150,7 +150,9 @@ def json_ld(lang, title, description, rendered):
     if questions:
         graph.append({"@type": "FAQPage", "@id": url_of(lang) + "#faq", "inLanguage": lang,
                       "mainEntity": questions})
-    return json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False)
+    data = json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False)
+    # Le JSON part dans une balise <script> : on neutralise ce qui pourrait la fermer.
+    return data.replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026")
 
 
 def page(lang, title, description, rendered, today):
@@ -246,6 +248,7 @@ def robots():
 
 
 def redirect_stub(target):
+    target = html.escape(target, quote=True)
     return f"""<!doctype html>
 <html lang="fr">
 <head>
@@ -298,7 +301,14 @@ def bp_air_redirects():
     for location in locations:
         if not location.startswith(AIR):
             continue
-        folder = ROOT / "BP-AIR" / location[len(AIR):]
+        path = location[len(AIR):]
+        # Le sitemap vient du réseau : on n'accepte que des chemins simples, sans « .. ».
+        if not re.fullmatch(r"(?:[A-Za-z0-9_-]+/)*", path):
+            continue
+        base = (ROOT / "BP-AIR").resolve()
+        folder = (base / path).resolve()
+        if folder != base and base not in folder.parents:
+            continue
         folder.mkdir(parents=True, exist_ok=True)
         (folder / "index.html").write_text(redirect_stub(location), encoding="utf-8")
         count += 1
