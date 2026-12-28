@@ -67,6 +67,7 @@ PROJECT_SITEMAPS = [
     "architecture-informatique-responsable", "green-claude", "green-codex", "green-skill",
     "nr-analysis-cli", "GPC-ONR", "claude_skill_accessibilite",
     "guide-maturite-parties-prenantes", "Energy-Languages", "bw_camera", "charte_benr",
+    "CO2_RAPL",
 ]
 
 
