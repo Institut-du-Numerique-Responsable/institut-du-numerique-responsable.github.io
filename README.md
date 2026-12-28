@@ -5,6 +5,8 @@
   </picture>
 </p>
 
+🇬🇧 [English version](README.en.md)
+
 # Site de l'Institut du Numérique Responsable sur GitHub Pages
 
 Ce dépôt publie <https://institut-du-numerique-responsable.github.io/>, la page de présentation des projets open source de l'INR en six langues : français, anglais, allemand, néerlandais, espagnol et italien.
