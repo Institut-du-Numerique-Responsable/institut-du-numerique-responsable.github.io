@@ -47,6 +47,7 @@ Sitemap: https://institut-du-numerique-responsable.github.io/architecture-inform
 Sitemap: https://institut-du-numerique-responsable.github.io/green-claude/sitemap.xml
 Sitemap: https://institut-du-numerique-responsable.github.io/green-codex/sitemap.xml
 Sitemap: https://institut-du-numerique-responsable.github.io/green-skill/sitemap.xml
+Sitemap: https://institut-du-numerique-responsable.github.io/green-sql/sitemap.xml
 Sitemap: https://institut-du-numerique-responsable.github.io/nr-analysis-cli/sitemap.xml
 Sitemap: https://institut-du-numerique-responsable.github.io/GPC-ONR/sitemap.xml
 Sitemap: https://institut-du-numerique-responsable.github.io/claude_skill_accessibilite/sitemap.xml
