@@ -54,3 +54,4 @@ Sitemap: https://institut-du-numerique-responsable.github.io/guide-maturite-part
 Sitemap: https://institut-du-numerique-responsable.github.io/Energy-Languages/sitemap.xml
 Sitemap: https://institut-du-numerique-responsable.github.io/bw_camera/sitemap.xml
 Sitemap: https://institut-du-numerique-responsable.github.io/charte_benr/sitemap.xml
+Sitemap: https://institut-du-numerique-responsable.github.io/CO2_RAPL/sitemap.xml
