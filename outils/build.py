@@ -64,7 +64,7 @@ AI_AGENTS = [
 
 # Sites de projet qui publient un sitemap : déclarés dans le robots.txt de la racine.
 PROJECT_SITEMAPS = [
-    "architecture-informatique-responsable", "green-claude", "green-codex", "green-skill",
+    "architecture-informatique-responsable", "green-claude", "green-codex", "green-skill", "green-sql",
     "nr-analysis-cli", "GPC-ONR", "claude_skill_accessibilite",
     "guide-maturite-parties-prenantes", "Energy-Languages", "bw_camera", "charte_benr",
     "CO2_RAPL",

@@ -1,10 +1,10 @@
 # Freie Werkzeuge für eine sparsame, barrierefreie und ethische Digitalisierung
 
-> Das Institut du Numérique Responsable (INR, Institut für nachhaltige IT) ist ein gemeinnütziger Verein nach französischem Recht (loi 1901), gegründet 2018. Wir veröffentlichen hier 25 Open-Source-Repositories.
+> Das Institut du Numérique Responsable (INR, Institut für nachhaltige IT) ist ein gemeinnütziger Verein nach französischem Recht (loi 1901), gegründet 2018. Wir veröffentlichen hier 26 Open-Source-Repositories.
 
 Das **Institut du Numérique Responsable (INR, Institut für nachhaltige IT)** ist ein gemeinnütziger Verein nach französischem Recht (loi 1901), gegründet 2018. Mit ISIT Belgien und ISIT Schweiz bildet es das europäische Netzwerk der Institutes for Sustainable IT (**ISIT**).
 
-Wir veröffentlichen hier **25 Open-Source-Repositories**. Ihre Teams finden darin Werkzeuge, um ressourcenschonenden Code zu schreiben, Energie und CO₂ einer Software zu messen, eine Website zu prüfen, eine verantwortungsvolle Architektur zu entwerfen und einen öffentlichen Auftrag zu formulieren.
+Wir veröffentlichen hier **26 Open-Source-Repositories**. Ihre Teams finden darin Werkzeuge, um ressourcenschonenden Code zu schreiben, Energie und CO₂ einer Software zu messen, eine Website zu prüfen, eine verantwortungsvolle Architektur zu entwerfen und einen öffentlichen Auftrag zu formulieren.
 
 [institutnr.org](https://institutnr.org) · [isit-europe.org](https://isit-europe.org) · [isit-be.org](https://isit-be.org/) · [isit-ch.org](https://isit-ch.org) · [contact@institutnr.org](mailto:contact@institutnr.org)
 
@@ -18,7 +18,7 @@ Wir veröffentlichen hier **25 Open-Source-Repositories**. Ihre Teams finden dar
 | Eine Erklärung zur Barrierefreiheit nach RGAA verfassen (französischer Referenzrahmen für Barrierefreiheit) | [claude_skill_accessibilite](https://github.com/Institut-du-Numerique-Responsable/claude_skill_accessibilite) |
 | Verschwendung in einer Anwendung im Produktivbetrieb aufspüren | [perf-sentinel](https://github.com/Institut-du-Numerique-Responsable/perf-sentinel) |
 | Die Auswirkungen einer generativen KI abschätzen | [eval_impact_ia](https://github.com/Institut-du-Numerique-Responsable/eval_impact_ia) |
-| Den Verbrauch eines Servers messen | [CO2_RAPL](https://github.com/Institut-du-Numerique-Responsable/CO2_RAPL) |
+| Den Verbrauch eines Prozessors unter Linux messen | [CO2_RAPL](https://github.com/Institut-du-Numerique-Responsable/CO2_RAPL) |
 | Eine ressourcenschonende Architektur entwerfen | [architecture-informatique-responsable](https://github.com/Institut-du-Numerique-Responsable/architecture-informatique-responsable) |
 | Den Reifegrad Ihrer Organisation bewerten | [GPC-ONR](https://github.com/Institut-du-Numerique-Responsable/GPC-ONR) |
 | Einen öffentlichen Auftrag für verantwortungsvolle Digitalisierung formulieren | [clausier_nr_v2](https://github.com/Institut-du-Numerique-Responsable/clausier_nr_v2) |
@@ -46,7 +46,7 @@ Wir passen einen gemeinsamen Satz von Regeln (RGESN, GR491, Opquast, RGAA) an je
 - **[perf-sentinel-simulation-lab](https://github.com/Institut-du-Numerique-Responsable/perf-sentinel-simulation-lab)**: lokales Kubernetes-Labor, das Perf Sentinel vor jeder Version validiert.
 - **[eval_impact_ia](https://github.com/Institut-du-Numerique-Responsable/eval_impact_ia)**: berechnet CO₂, Energie, Wasser und abiotische Ressourcen einer generativen KI.
 - **[Energy-Languages](https://github.com/Institut-du-Numerique-Responsable/Energy-Languages)** ([Website](https://institut-du-numerique-responsable.github.io/Energy-Languages/)): vergleicht den Energieverbrauch von Programmiersprachen.
-- **[CO2_RAPL](https://github.com/Institut-du-Numerique-Responsable/CO2_RAPL)**: schätzt den Verbrauch und den CO₂-Fußabdruck eines Linux-Servers.
+- **[CO2_RAPL](https://github.com/Institut-du-Numerique-Responsable/CO2_RAPL)** ([Website](https://institut-du-numerique-responsable.github.io/CO2_RAPL/en/)): misst die Leistung des Prozessors unter Linux und schätzt seine CO₂-Emissionen.
 - **[myimpact](https://github.com/Institut-du-Numerique-Responsable/myimpact)** ([Website](https://myimpact.isit-europe.org/)): Rechner für Ihre persönlichen digitalen Auswirkungen.
 
 ### Prüfen und steuern
@@ -66,6 +66,10 @@ Wir passen einen gemeinsamen Satz von Regeln (RGESN, GR491, Opquast, RGAA) an je
 - **[wiki-nr](https://github.com/Institut-du-Numerique-Responsable/wiki-nr)** ([Website](https://de.wiki.isit-europe.org/nr/Green_IT)): Quellen des Wikis zur verantwortungsvollen Digitalisierung, in fünf Sprachen.
 - **[boite_a_outils](https://github.com/Institut-du-Numerique-Responsable/boite_a_outils)** ([Website](https://sustainableit-tools.isit-europe.org/)): Katalog von Werkzeugen für verantwortungsvolle Digitalisierung.
 - **[charte_benr](https://github.com/Institut-du-Numerique-Responsable/charte_benr)** ([Website](https://institut-du-numerique-responsable.github.io/charte_benr/)): Charta der Ehrenamtlichen des INR.
+
+### Digital aufräumen
+
+- **[boitenette](https://github.com/Institut-du-Numerique-Responsable/boitenette)**: Boîte Nette findet überflüssige E-Mails in Ihrem Postfach, verschiebt sie in den Papierkorb und zeigt den frei gewordenen Speicherplatz an. Projekt in der Konzeptionsphase für den Digital Cleanup Day, noch ohne Code.
 
 ### Persönliche Daten schützen
 
@@ -126,6 +130,6 @@ Das **RGESN** (Référentiel général d'écoconception de services numériques)
 
 Sind diese Werkzeuge frei?
 
-Ja. Sie dürfen jedes der 25 öffentlichen Repositories nutzen, ändern und weitergeben, gemäß der Lizenz, die im Repository angegeben ist.
+Ja. Sie dürfen jedes der 26 öffentlichen Repositories nutzen, ändern und weitergeben, gemäß der Lizenz, die im Repository angegeben ist.
 
-Liste der Repositories geprüft am 19.12.2026.
+Liste der Repositories geprüft am 20.12.2026.
